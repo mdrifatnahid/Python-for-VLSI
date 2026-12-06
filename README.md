@@ -6,7 +6,7 @@ Python exercises and scripts for VLSI / IC design automation, built while learni
 
 | Folder | Topic | Status |
 |---|---|---|
-| [`01_basics/`](01_basics/) | Variables, data types, numbers, strings booleans
+| [`01_basics/`](01_basics/) | Variables, data types, numbers, strings, booleans | In progress |
 
 ## How to run
 
